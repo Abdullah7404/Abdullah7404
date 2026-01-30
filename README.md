@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Muhammad Abdullah 👋
 
-<!--
-**Abdullah7404/Abdullah7404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Aspiring Data Scientist | Python Enthusiast | Problem Solver
 
-Here are some ideas to get you started:
+I am a passionate learner currently diving deep into the world of **Data Science** and **Machine Learning**. I love turning raw data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ My Tech Stack
+- **Languages:** Python (Primary) 🐍
+- **Tools & Tech:** Git, GitHub, VS Code
+- **Currently Learning:** Data Analysis (Pandas, NumPy), Data Visualization (Matplotlib, Seaborn)
+
+---
+
+### 🔭 Current Focus
+- 🐍 Mastering Python Functions and Logic building.
+- 📊 Exploring how to clean and analyze datasets.
+- 🧪 Building small automation scripts and data tools.
+
+---
+
+### 📫 Let's Connect!
+- **GitHub:** [Abdullah7404](https://github.com/Abdullah7404)
+- 💬 Ask me about: Python, Data Logic, or just to say hi!
+
+---
+*“In God we trust, all others must bring data.” – W. Edwards Deming*
